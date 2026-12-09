@@ -6,3 +6,15 @@ body {
     margin: 0px;
     font-family: sans-serif;
 }
+
+#navbar {
+    background: rgb(33, 131, 138);
+    display: flex;
+    justify-content: flex-end;
+}
+
+#navbar a {
+    text-decoration: none;
+    color: white; 
+    padding: 24px;
+}
